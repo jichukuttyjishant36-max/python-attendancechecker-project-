@@ -13,6 +13,8 @@ def welcome():
   print("=====================")
   name = input("\nEnter your name: ")
   print(f"name: {name}")
+  course = input("Enter your course: ")
+  print(f"course: {course}")
 
 def ask_question():
   print("\nAnswer the questions")
